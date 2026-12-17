@@ -60,9 +60,9 @@ stos.pop(0)
 #print(wyjscie)
 #print(stos)
 
-if len(stos) == 1:
-    wyjscie.append(stos[0])
-    stos.pop(0)
+while len(stos) != 0:
+    wyjscie.append(stos[-1])
+    stos.pop(-1)
 #print(wyjscie)
 #print(stos)
 
